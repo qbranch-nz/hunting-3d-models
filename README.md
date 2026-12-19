@@ -53,5 +53,5 @@ Functional 3D-printable models and notes on materials, thread pitches, and round
 
 ## Notes & Disclaimer
 
-- `1/2x28` variants intentionally omit modeled threads because fine pitches rarely print reliably enough to thread straight on.
+- `1/2x28` variants intentionally omit modeled threads because fine pitches rarely print reliably enough to thread straight on. They will require a tap to be used to cut the threads.
 - Verify local laws, safe handling, and fitment before printing or using any part.
